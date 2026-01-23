@@ -1,7 +1,7 @@
 # Lab 2-1: Intro to Packet Tracer and Deploying/Pinging Devices
 
 ## Summary
-In this lab, we used Cisco Packet Tracer to connect 6 computers to 2 switches.
+In this lab, we used Cisco Packet Tracer to connect 6 computers to 2 switches and tested to see if we could ping one PC from another.
 
 ## Problems
 No problems were encountered in this lab.
