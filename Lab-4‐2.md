@@ -1,4 +1,4 @@
-# Lab 4-2
+# Lab 4-2: Classful Subnetting - Packet Tracer
 
 ## Summary
 This lab involved modeling a network between three different routers and connecting the networks together using Packet Tracer.
