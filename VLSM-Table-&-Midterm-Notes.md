@@ -30,7 +30,7 @@ Given a network address of `129.170.8.0/24` (mask `255.255.255.0`), split this n
 
 To this, determine how many bits we need for the subnet ID. For this example, if we took 2 bits from the host ID, it would give us 4 possible values (`00`, `01`, `10`, `11`).
 
-Binary IP: (/26 with subnet ID. we borrow 2 bits from the host ID, moving `/24` -> `/26`)
+Binary IP: (/26 with subnet ID. we borrow 2 bits from the host ID, moving `/24` -> `/26`). Can also use VLSM table and see they increment every `0.0.0.64`.
 
 `Network                    Subnet Host    `
 
