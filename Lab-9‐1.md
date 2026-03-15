@@ -3,7 +3,7 @@
 ## Summary
 This lab involved understanding how to connect multiple networks through multiple routers.
 
-To add the static routes to each router, the following command should be used:
+To add the static routes to each router, add a serial device and assign an IP to each serial interface. Use the following command::
 
 `ip route <network to add> <subnet mask> <ip of interface to use>`
 
